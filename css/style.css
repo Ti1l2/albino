@@ -1,4 +1,5 @@
 body {
+  direction: rtl;
   background-color: lavender;
   font-family: Arial;
   margin: 0px;
@@ -10,12 +11,12 @@ body {
   padding: 20px;
 }
 
-h1 {
+.header h1 {
   color: purple;
   font-size: 36px;
 }
 
-.sub {
+.header p {
   text-align: center;
   color: gray;
 }
@@ -26,7 +27,7 @@ h1 {
   padding: 12px;
 }
 
-.menu {
+#nav a {
   color: white;
   font-size: 18px;
   padding: 10px;
@@ -67,7 +68,7 @@ li {
   text-align: center;
 }
 
-.photo {
+.pic img {
   border-style: solid;
   border-color: plum;
 }
@@ -79,6 +80,8 @@ li {
 }
 
 .ref {
+  direction: ltr;
+  text-align: right;
   font-size: 15px;
 }
 
