@@ -1,0 +1,103 @@
+body {
+  direction: rtl;
+  background-color: lavender;
+  font-family: Arial;
+  margin: 0px;
+}
+
+.header {
+  background-color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.header h1 {
+  color: purple;
+  font-size: 36px;
+}
+
+.header p {
+  text-align: center;
+  color: gray;
+}
+
+#nav {
+  background-color: purple;
+  text-align: center;
+  padding: 12px;
+}
+
+#nav a {
+  color: white;
+  font-size: 18px;
+  padding: 10px;
+}
+
+.content {
+  background-color: white;
+  margin: 25px;
+  padding: 25px;
+}
+
+h2 {
+  background-color: lavender;
+  color: purple;
+  padding: 10px;
+  border-style: solid;
+  border-color: plum;
+}
+
+h3 {
+  color: darkred;
+}
+
+h4 {
+  color: darkred;
+}
+
+p {
+  font-size: 17px;
+  text-align: right;
+}
+
+li {
+  font-size: 17px;
+}
+
+.pic {
+  text-align: center;
+}
+
+.pic img {
+  border-style: solid;
+  border-color: plum;
+}
+
+.caption {
+  text-align: center;
+  color: gray;
+  font-size: 14px;
+}
+
+.ref {
+  direction: ltr;
+  text-align: right;
+  font-size: 15px;
+}
+
+th {
+  background-color: purple;
+  color: white;
+  padding: 10px;
+}
+
+td {
+  padding: 10px;
+}
+
+.footer {
+  background-color: purple;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
